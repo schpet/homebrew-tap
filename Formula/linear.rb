@@ -1,25 +1,25 @@
 class Linear < Formula
   desc "Work with Linear issues, projects and teams from the command line"
   homepage "https://github.com/schpet/linear-cli"
-  version "3.1.0"
+  version "4.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/schpet/linear-cli/releases/download/v3.1.0/linear-aarch64-apple-darwin.tar.xz"
-      sha256 "bba81cf3ce19f3486f1ada52cf9841a8d749fca716338ea684e6b3b08a706954"
+      url "https://github.com/schpet/linear-cli/releases/download/v4.0.0/linear-aarch64-apple-darwin.tar.xz"
+      sha256 "8066583114a5f98a14395efa8d2bce01ebf5ee87fd5f817da1d22f4a3729bb35"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/schpet/linear-cli/releases/download/v3.1.0/linear-x86_64-apple-darwin.tar.xz"
-      sha256 "d9e3cea4f5703bfc2a3c98627e4bb69d7532af39a9d523165025a9015392e0b7"
+      url "https://github.com/schpet/linear-cli/releases/download/v4.0.0/linear-x86_64-apple-darwin.tar.xz"
+      sha256 "9efd6151e4309ad17a312bdc54064c4920bca564d25c54c34908de8612455109"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/schpet/linear-cli/releases/download/v3.1.0/linear-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4b0b15b69464e8b6a665290d702817654be2124cf1d58fad7d7ed5754f9431d7"
+      url "https://github.com/schpet/linear-cli/releases/download/v4.0.0/linear-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "93f54f0c4f6167538a5b47808cbad56a27dd2872fea40c1a948450b35376212e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/schpet/linear-cli/releases/download/v3.1.0/linear-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bf7712097ce6a01e8a379de8357eca66d5748050201d336ba787b6ad3687f3e7"
+      url "https://github.com/schpet/linear-cli/releases/download/v4.0.0/linear-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e18939429e57de9a2d8cf5f450a384aba02df264fe94b7e4d981484afd218032"
     end
   end
   license "ISC"
